@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes Cloud</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e1e1e, #000);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 30px;
+      letter-spacing: 1px;
+    }
+
+    .input-area {
+      display: flex;
+      gap: 10px;
+    }
+
+    input {
+      flex: 1;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+    }
+
+    button {
+      padding: 12px 18px;
+      font-size: 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #ffca28;
+      color: #000;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #e2b125;
+    }
+
+    .note {
+      background: #222;
+      margin-top: 15px;
+      padding: 18px;
+      border-radius: 8px;
+      font-size: 17px;
+      position: relative;
+    }
+
+    .delete-btn {
+      margin-top: 10px;
+      background: #ff5252;
+      color: white;
+      padding: 7px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .delete-btn:hover {
+      background: #e04848;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Notes Cloud ✨</h2>
+
+  <div class="input-area">
+    <input id="noteInput" placeholder="Write your note...">
+    <button onclick="addNote()">Add</button>
+  </div>
+
+  <div id="notes"></div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
